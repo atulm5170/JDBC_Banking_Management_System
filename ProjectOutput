@@ -1,0 +1,134 @@
+==================Welcome To Banking Management System==============
+
+1. Register
+2. login
+3. Exit
+Enter Your Choice
+1
+
+Enter Full Name
+Atul Mishra
+
+Enter Email
+atul@gmail.com
+
+Enter Password
+1234
+
+registration Sucessfully
+
+
+==================Welcome To Banking Management System==============
+
+1. Register
+2. login
+3. Exit
+Enter Your Choice
+2
+
+Enter Email
+atul@gmail.com
+
+Enter Password
+1234
+
+User Logged In
+
+1. Open A new Bank Account
+2. Exit
+1
+
+Enter Full name
+Atul Mishra
+
+Enter Initial amount
+10000
+
+Enter Security pin
+1234
+
+Accounte Created Sucessfully
+Your Account Number is : 1000100
+
+
+1. debit Money
+2. credit money
+3. Transfer Money
+4. check Balance
+5. Log Out
+Enter your Choice
+4
+
+Enter Security Pin
+1234
+
+Balance : 10000.0
+
+
+1. debit Money
+2. credit money
+3. Transfer Money
+4. check Balance
+5. Log Out
+Enter your Choice
+1
+
+Enter Amount
+2000
+
+Enter Security Pin
+1234
+
+Rs. 2000.0is debited sucessfully
+
+
+1. debit Money
+2. credit money
+3. Transfer Money
+4. check Balance
+5. Log Out
+Enter your Choice
+2
+
+Enter Amount
+3000
+
+Enter Security pin
+1234
+
+Rs 3000.0 credited sucessfully
+
+
+1. debit Money
+2. credit money
+3. Transfer Money
+4. check Balance
+5. Log Out
+Enter your Choice
+4
+
+Enter Security Pin
+1234
+
+Balance : 11000.0
+
+
+1. debit Money
+2. credit money
+3. Transfer Money
+4. check Balance
+5. Log Out
+Enter your Choice
+5
+
+
+==================Welcome To Banking Management System==============
+
+1. Register
+2. login
+3. Exit
+Enter Your Choice
+3
+
+Thank you For Using Banking System
+Exitting System

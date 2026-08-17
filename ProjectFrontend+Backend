@@ -1,0 +1,442 @@
+🏦 1. Home / Login Page
+
+Tumhare console ka:
+
+1. Register
+2. Login
+3. Exit
+
+Frontend mein:
+
+┌──────────────────────────────────────────────────────┐
+│                                                      │
+│              🏦 BANKING MANAGEMENT SYSTEM            │
+│                                                      │
+│        Secure • Simple • Fast Banking                │
+│                                                      │
+│     ┌────────────────────────────────────────┐       │
+│     │                 LOGIN                  │       │
+│     │                                        │       │
+│     │  Email                                 │       │
+│     │  [ atul@gmail.com                  ]  │       │
+│     │                                        │       │
+│     │  Password                              │       │
+│     │  [ •••••••••                       ]  │       │
+│     │                                        │       │
+│     │          [       LOGIN       ]         │       │
+│     │                                        │       │
+│     │  Don't have an account?                │       │
+│     │          [ Register ]                  │       │
+│     └────────────────────────────────────────┘       │
+│                                                      │
+└──────────────────────────────────────────────────────┘
+📝 2. Register Page
+
+Tumhare:
+
+1. Register
+
+
+Enter Full Name
+Enter Email
+Enter Password
+
+ka frontend:
+
+┌──────────────────────────────────────────────────────┐
+│                 🏦 CREATE ACCOUNT                    │
+│                                                      │
+│  Full Name                                           │
+│  [ Atul Mishra                                    ]  │
+│                                                      │
+│  Email                                               │
+│  [ atul@gmail.com                                 ]  │
+│                                                      │
+│  Password                                            │
+│  [ •••••••••                                      ]  │
+│                                                      │
+│              [ CREATE ACCOUNT ]                      │
+│                                                      │
+│       Already have an account? Login                 │
+└──────────────────────────────────────────────────────┘
+
+Successful registration:
+
+┌───────────────────────────────────────┐
+│        ✅ Registration Successful     │
+│                                       │
+│        Account created successfully   │
+│                                       │
+│              [ Login ]                │
+└───────────────────────────────────────┘
+🔐 3. Login
+
+Tumhare console:
+
+Enter Email
+Enter Password
+
+
+User Logged In
+
+Frontend:
+
+┌───────────────────────────────────────┐
+│              🔐 LOGIN                 │
+│                                       │
+│ Email                                 │
+│ [ atul@gmail.com                   ]  │
+│                                       │
+│ Password                              │
+│ [ •••••••••                        ]  │
+│                                       │
+│             [ LOGIN ]                 │
+│                                       │
+│ ❌ Incorrect Password                 │
+│                                       │
+└───────────────────────────────────────┘
+
+Aur jo tumne specifically bola tha:
+
+Email galat → email dobara
+
+❌ Email not found
+Please enter email again
+
+Password galat → password dobara
+
+❌ Incorrect password
+Please enter password again
+
+Frontend mein ye validation easily ho jayegi.
+
+🏦 4. Account Open Page
+
+Login ke baad tumhare console mein:
+
+1. Open A new Bank Account
+2. Exit
+
+Frontend:
+
+┌──────────────────────────────────────────────────────┐
+│ 🏦 Welcome, Atul Mishra                    [Logout]   │
+├──────────────────────────────────────────────────────┤
+│                                                      │
+│              OPEN YOUR BANK ACCOUNT                  │
+│                                                      │
+│ Full Name                                             │
+│ [ Atul Mishra                                    ]   │
+│                                                      │
+│ Initial Amount                                        │
+│ [ ₹ 10,000                                        ]  │
+│                                                      │
+│ Security PIN                                          │
+│ [ ••••                                            ]  │
+│                                                      │
+│              [ OPEN ACCOUNT ]                        │
+│                                                      │
+└──────────────────────────────────────────────────────┘
+
+Successful:
+
+┌─────────────────────────────────────────┐
+│       ✅ Account Created Successfully   │
+│                                         │
+│       Account Number                    │
+│       1000100                           │
+│                                         │
+│       Initial Balance                   │
+│       ₹10,000                           │
+│                                         │
+│            [ Go To Dashboard ]          │
+└─────────────────────────────────────────┘
+📊 5. Main Banking Dashboard
+
+Ye tumhare project ka main screen hoga.
+
+Console:
+
+1. debit Money
+2. credit money
+3. Transfer Money
+4. check Balance
+5. Log Out
+
+Frontend mein:
+
+┌─────────────────────────────────────────────────────────┐
+│ 🏦 BANKING SYSTEM                       Atul Mishra 👤 │
+│                                         [ Logout ]      │
+├─────────────────────────────────────────────────────────┤
+│                                                         │
+│  AVAILABLE BALANCE                                      │
+│                                                         │
+│  ₹11,000.00                                             │
+│                                                         │
+│  Account No: 1000100                                    │
+│                                                         │
+├──────────────────┬──────────────────┬───────────────────┤
+│                  │                  │                   │
+│   💰 CREDIT      │   💸 DEBIT      │   🔄 TRANSFER    │
+│                  │                  │                   │
+│   Add Money      │   Withdraw       │   Send Money      │
+│                  │                  │                   │
+├──────────────────┴──────────────────┴───────────────────┤
+│                                                         │
+│                 🔐 CHECK BALANCE                        │
+│                                                         │
+│                  [ View Balance ]                       │
+│                                                         │
+└─────────────────────────────────────────────────────────┘
+💸 6. Debit Money
+
+Console:
+
+1. debit Money
+
+
+Enter Amount
+2000
+
+
+Enter Security Pin
+1234
+
+
+Rs. 2000 is debited successfully
+
+Frontend:
+
+┌────────────────────────────────────────────┐
+│              💸 DEBIT MONEY                │
+│                                            │
+│ Current Balance                            │
+│ ₹11,000                                    │
+│                                            │
+│ Amount                                     │
+│ [ ₹2,000                                ]  │
+│                                            │
+│ Security PIN                               │
+│ [ ••••                                  ]  │
+│                                            │
+│             [ DEBIT MONEY ]                │
+│                                            │
+└────────────────────────────────────────────┘
+
+Success:
+
+✅ ₹2,000 debited successfully
+
+
+Remaining Balance
+₹9,000
+💰 7. Credit Money
+
+Console:
+
+2. credit money
+
+
+Enter Amount
+3000
+
+
+Enter Security Pin
+1234
+
+
+Rs 3000 credited successfully
+
+Frontend:
+
+┌────────────────────────────────────────────┐
+│              💰 CREDIT MONEY               │
+│                                            │
+│ Amount                                     │
+│ [ ₹3,000                                ]  │
+│                                            │
+│ Security PIN                               │
+│ [ ••••                                  ]  │
+│                                            │
+│             [ CREDIT MONEY ]               │
+│                                            │
+└────────────────────────────────────────────┘
+
+Success:
+
+✅ ₹3,000 credited successfully
+
+
+New Balance
+₹11,000
+🔄 8. Transfer Money
+
+Console:
+
+3. Transfer Money
+
+
+Enter Receiver Account Number
+1000101
+
+
+Enter Amount to Send
+5000
+
+
+Enter Security Pin
+1234
+
+Frontend:
+
+┌───────────────────────────────────────────────┐
+│               🔄 TRANSFER MONEY               │
+│                                               │
+│ Your Account                                  │
+│ 1000100                                       │
+│                                               │
+│ Receiver Account Number                       │
+│ [ 1000101                                  ]  │
+│                                               │
+│ Amount                                        │
+│ [ ₹5,000                                   ]  │
+│                                               │
+│ Security PIN                                  │
+│ [ ••••                                     ]  │
+│                                               │
+│             [ TRANSFER MONEY ]                │
+│                                               │
+└───────────────────────────────────────────────┘
+
+Confirmation:
+
+┌──────────────────────────────────────┐
+│        Confirm Transfer              │
+│                                      │
+│ From:       1000100                  │
+│ To:         1000101                  │
+│ Amount:     ₹5,000                   │
+│                                      │
+│ [ Cancel ]        [ Confirm ]        │
+└──────────────────────────────────────┘
+
+Success:
+
+✅ Transaction Successful
+
+
+₹5,000 transferred successfully
+👁️ 9. Check Balance
+
+Console:
+
+4. check Balance
+
+
+Enter Security Pin
+1234
+
+
+Balance : 11000.0
+
+Frontend:
+
+┌────────────────────────────────────────────┐
+│               💳 BALANCE                   │
+│                                            │
+│ Account Number                             │
+│ 1000100                                    │
+│                                            │
+│ Current Balance                            │
+│                                            │
+│             ₹11,000.00                     │
+│                                            │
+│ Security PIN                               │
+│ [ ••••                                  ]  │
+│                                            │
+│             [ CHECK BALANCE ]              │
+└────────────────────────────────────────────┘
+🚪 10. Logout
+
+Console:
+
+5. Log Out
+
+Frontend:
+
+┌────────────────────────────────────┐
+│                                    │
+│       Are you sure you want        │
+│              to logout?            │
+│                                    │
+│    [ Cancel ]       [ Logout ]     │
+│                                    │
+└────────────────────────────────────┘
+
+Logout ke baad:
+
+🏦 Banking Management System
+
+
+[ Login ]
+[ Register ]
+🔥 Final complete frontend flow
+
+Tumhare current Java project ko exactly follow karte hue:
+
+                    🏦 BANKING SYSTEM
+                           │
+              ┌────────────┴────────────┐
+              │                         │
+           REGISTER                    LOGIN
+              │                         │
+              ↓                         ↓
+        Full Name                   Email
+        Email                       Password
+        Password                       │
+              │                  ┌──────┴──────┐
+              ↓                  │             │
+        Account Created        Wrong         Correct
+                                  │             │
+                              Again Ask        ↓
+                                           ACCOUNT CHECK
+                                                │
+                                    ┌───────────┴───────────┐
+                                    │                       │
+                              No Account                Account
+                                    │                       │
+                                    ↓                       ↓
+                              OPEN ACCOUNT             DASHBOARD
+                                    │                       │
+                                    └───────────┬───────────┘
+                                                ↓
+                           ┌──────────┬─────────┼──────────┐
+                           ↓          ↓         ↓          ↓
+                        💸 Debit   💰 Credit  🔄 Transfer  💳 Balance
+                           │          │         │          │
+                           └──────────┴─────────┴──────────┘
+                                                │
+                                                ↓
+                                             Logout
+                                                │
+                                                ↓
+                                              Login
+Aur backend se connection
+
+Final mein:
+
+                 FRONTEND
+              HTML/CSS/JS
+                    │
+              fetch("/api/...")
+                    │
+                    ↓
+             SPRING BOOT
+              REST API
+                    │
+                    ↓
+                 JDBC
+                    │
+                    ↓
+                MYSQL
